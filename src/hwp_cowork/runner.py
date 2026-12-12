@@ -135,7 +135,7 @@ FILE_IN = {"csv", "image", "capsule", "keyring", "dir", "log", "checkpoint", "po
 # JSON 문자열이라 경로가 아니다). 2026-11-15: batch_fill.data 가 설명의 '이름' 때문에 _check 를 통과해 바꿔 넣지 않은 채
 # rhwp 로 갔다 — 절대경로로 샌드박스 밖을 읽을 수 있었다
 TOOL_FILE_IN = {"hwp_batch_fill": {"data"}, "hwp_import_pdf": {"resourceLimits"}}
-# 이 서버에서 아직 쓰지 않는 기능 (rhwp v0.9.0 신규) — 결과 자리(새 작업·쪽 그림 폴더)를 서버가 정하기 전까지 분명한 이유로 막는다
+# 이 서버에서 아직 쓰지 않는 기능 (rhwp v0.9.0 에서 생김, v0.9.2 그대로) — 결과 자리(새 작업·쪽 그림 폴더)를 서버가 정하기 전까지 분명한 이유로 막는다
 SERVER_BLOCKED = {
     "hwp_import_pdf": "PDF 가져오기는 이 서버에 아직 연결하지 않았다 — PDF 는 nas 커넥터로 읽는다",
     "hwp_export_png": "쪽 그림은 hwp_preview 로 본다",
